@@ -1,0 +1,43 @@
+## Build directories
+bin/
+obj/
+out/
+
+## Visual Studio files
+.vs/
+*.user
+*.userosscache
+*.suo
+
+## JetBrains Rider
+.idea/
+*.sln.iml
+
+## Logs
+*.log
+
+## Generated files
+*.cache
+*.dbmdl
+*.jfm
+
+## NuGet
+*.nupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+## Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+## Autofac, StyleCop, others
+stylecop*.cache
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Publish output
+publish/
