@@ -42,8 +42,8 @@ class Program
             Console.WriteLine(num + " is not prime");
 
         }
-        Console.WriteLine("Sum of " + num + " and " + num2+ " is "+ Add(num,num2));
-        Class1 class1  = new Class1();
+        Console.WriteLine("Sum of " + num + " and " + num2 + " is " + Add(num, num2));
+        Class1 class1 = new Class1();
         class1.SayHello();
         Car car1 = new Car();
         car1.Brand = "Toyota";
@@ -64,8 +64,8 @@ class Program
         car3.Stop();
 
         List<Employee> employees = new List<Employee>
-        { 
-            new Employee{Id=1, Name="Alice", Salary=12000 },            
+        {
+            new Employee{Id=1, Name="Alice", Salary=12000 },
             new Employee{Id=2, Name="Alex", Salary=16000 },
 
             new Employee{Id=3, Name="lisa", Salary=19000 }
@@ -87,7 +87,26 @@ class Program
         Console.WriteLine("\n ----Highest Salary Employee----");
         highest.Display();
 
-    }
+        Console.WriteLine("\n ----Inheritance----");
+
+        Employees emp = new Employees(1, "John", 50000);
+        emp.Display();
+
+        Console.WriteLine("\n ----Polymorphism----");
+        Animal animal;
+        animal = new Dog();
+        animal.Speak();
+        animal = new Cat();
+        animal.Speak();
+
+        Console.WriteLine("\n ----Abstract Class----");
+        Shape c = new Circle(5);
+        Console.WriteLine("Circle Area: " + c.Area());
+
+        Shape r = new Rectangle(4, 6);
+        Console.WriteLine("Rectangle Area: " + r.Area());
+    
+}
     public static bool IsPrime(int num)
     {
         if (num <= 1)
